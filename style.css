@@ -1,0 +1,331 @@
+body {
+
+    margin: 0;
+
+    font-family: sans-serif;
+
+    background: #f0f2f5;
+}
+
+.app {
+
+    display: flex;
+
+    height: 100vh;
+}
+
+/* サイドバー */
+
+.sidebar {
+
+    width: 200px;
+
+    background: #222;
+
+    color: white;
+
+    padding: 20px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+}
+
+.sidebar button {
+
+    padding: 10px;
+
+    border: none;
+
+    cursor: pointer;
+}
+
+/* メイン */
+
+.main {
+
+    flex: 1;
+
+    padding: 30px;
+
+    overflow-y: auto;
+}
+
+/* 入力 */
+
+.input-area {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+}
+
+.full-width {
+
+    width: 100%;
+}
+
+input {
+
+    padding: 10px;
+
+    font-size: 14px;
+
+    width: fit-content;
+
+    cursor: pointer;
+}
+
+button {
+
+    padding: 10px;
+
+    cursor: pointer;
+}
+
+.hidden {
+
+    display: none;
+}
+
+/* 種類 */
+
+.task-type-block {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+}
+
+.radio-title {
+
+    font-weight: bold;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+/* 日付入力 */
+
+.date-container {
+
+    display: flex;
+
+    gap: 30px;
+}
+
+.date-column {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+}
+
+/* 追加ボタン */
+#addButton {
+
+    width: fit-content;
+
+    margin-left: 0;
+}
+
+/* タスク一覧 */
+
+#taskList {
+
+    margin-top: 20px;
+
+    padding: 0;
+}
+
+.task-item {
+
+    list-style: none;
+
+    background: white;
+
+    margin-top: 10px;
+
+    padding: 10px;
+
+    border-radius: 10px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+}
+
+.task-info {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 5px;
+}
+
+.complete-btn {
+
+    background: #2563eb;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 5px;
+
+    padding: 8px;
+
+    margin-right: 5px;
+}
+
+.delete-btn {
+
+    background: red;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 5px;
+
+    padding: 8px;
+}
+
+/* Result */
+
+.result-item {
+
+    list-style: none;
+
+    background: #dbeafe;
+
+    margin-top: 10px;
+
+    padding: 10px;
+
+    border-radius: 10px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+}
+
+/* カレンダー */
+
+.calendar-header {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    margin-bottom: 20px;
+}
+
+#calendar {
+
+    display: grid;
+
+    grid-template-columns: repeat(7, 1fr);
+
+    gap: 10px;
+}
+
+/* 曜日 */
+
+.week {
+
+    color: white;
+
+    padding: 10px;
+
+    text-align: center;
+
+    border-radius: 5px;
+
+    font-weight: bold;
+}
+
+.week-normal {
+
+    background: #444;
+}
+
+.week-sat {
+
+    background: #1e3a8a;
+}
+
+.week-sun {
+
+    background: #991b1b;
+}
+
+/* 日付 */
+
+.day {
+
+    min-height: 120px;
+
+    background: white;
+
+    padding: 5px;
+
+    border-radius: 10px;
+
+    overflow-y: auto;
+}
+
+.day-sat {
+
+    background: #dbeafe;
+}
+
+.day-sun {
+
+    background: #fee2e2;
+}
+
+.day-number {
+
+    font-weight: bold;
+
+    margin-bottom: 5px;
+}
+
+/* イベント */
+
+.event {
+
+    background: #bfdbfe;
+
+    margin-top: 5px;
+
+    padding: 3px;
+
+    border-radius: 5px;
+
+    font-size: 12px;
+}
+
+.event-oneday {
+
+    background: #fecaca;
+}

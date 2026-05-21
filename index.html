@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Schedule App
+    </title>
+
+    <!-- flatpickr -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- サイドバー -->
+
+    <div class="sidebar">
+
+        <h2>
+            Menu
+        </h2>
+
+        <button id="todoMenu">
+            ToDo
+        </button>
+
+        <button id="calendarMenu">
+            Calendar
+        </button>
+
+        <button id="resultMenu">
+            Result
+        </button>
+
+    </div>
+
+    <!-- メイン -->
+
+    <div class="main">
+
+        <!-- ToDo -->
+
+        <div id="todoPage">
+
+            <h1>
+                ToDo App
+            </h1>
+
+            <div class="input-area">
+
+                <!-- 内容 -->
+
+                <div class="full-width">
+
+                    <label>
+                        予定内容
+                    </label>
+
+                    <input
+                        type="text"
+                        id="taskInput"
+                        placeholder="予定内容"
+                    >
+                    <textarea
+                        id="memoInput"
+                        placeholder="メモ"
+                    ></textarea>
+
+                </div>
+
+                <!-- 通常 -->
+
+                <div class="task-type-block">
+
+                    <label class="radio-title">
+
+                        <input
+                            type="radio"
+                            name="taskType"
+                            value="normal"
+                            checked
+                        >
+
+                        通常
+
+                    </label>
+
+                    <div
+                        id="normalInputs"
+                        class="date-container"
+                    >
+
+                        <div class="date-column">
+
+                            <label>
+                                開始日
+                            </label>
+
+                            <input
+                                type="text"
+                                id="startDate"
+                                readonly
+                            >
+
+                            <label>
+                                開始時刻
+                            </label>
+
+                            <input
+                                type="text"
+                                id="startTime"
+                                readonly
+                            >
+
+                        </div>
+
+                        <div class="date-column">
+
+                            <label>
+                                終了日
+                            </label>
+
+                            <input
+                                type="text"
+                                id="endDate"
+                                readonly
+                            >
+
+                            <label>
+                                終了時刻
+                            </label>
+
+                            <input
+                                type="text"
+                                id="endTime"
+                                readonly
+                            >
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- 1日だけ -->
+
+                <div class="task-type-block">
+
+                    <label class="radio-title">
+
+                        <input
+                            type="radio"
+                            name="taskType"
+                            value="oneday"
+                        >
+
+                        1日だけ
+
+                    </label>
+
+                    <div
+                        id="onedayInputs"
+                        class="date-container hidden"
+                    >
+
+                        <div class="date-column">
+
+                            <label>
+                                日付
+                            </label>
+
+                            <input
+                                type="text"
+                                id="oneDate"
+                                readonly
+                            >
+
+                        </div>
+
+                        <div class="date-column">
+
+                            <label>
+                                開始時刻
+                            </label>
+
+                            <input
+                                type="text"
+                                id="oneStartTime"
+                                readonly
+                            >
+
+                        </div>
+
+                        <div class="date-column">
+
+                            <label>
+                                終了時刻
+                            </label>
+
+                            <input
+                                type="text"
+                                id="oneEndTime"
+                                readonly
+                            >
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <button id="addButton">
+                    追加
+                </button>
+
+            </div>
+
+            <!-- タスク一覧 -->
+
+            <h2>
+                タスク一覧
+            </h2>
+
+            <ul id="taskList"></ul>
+
+        </div>
+
+        <!-- カレンダー -->
+
+        <div
+            id="calendarPage"
+            class="hidden"
+        >
+
+            <div class="calendar-header">
+
+                <button id="prevMonth">
+                    ◀
+                </button>
+
+                <h2 id="monthTitle"></h2>
+
+                <button id="nextMonth">
+                    ▶
+                </button>
+
+            </div>
+
+            <div id="calendar"></div>
+
+        </div>
+
+        <!-- Result -->
+
+        <div
+            id="resultPage"
+            class="hidden"
+        >
+
+            <h1>
+                Completed Tasks
+            </h1>
+
+            <ul id="resultList"></ul>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- flatpickr -->
+
+<script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/flatpickr/dist/l10n/ja.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
